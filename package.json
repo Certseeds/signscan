@@ -1,6 +1,6 @@
 {
   "name": "@nanoseeds/signscan",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "signscan: a cli tool to scan the application signing cert in a folder",
   "type": "module",
   "keywords": [
