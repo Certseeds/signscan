@@ -1,13 +1,41 @@
 {
-  "name": "signscan",
+  "name": "@nanoseeds/signscan",
   "version": "0.0.2",
   "description": "signscan: a cli tool to scan the application signing cert in a folder",
   "type": "module",
-  "private": true,
-  "keywords": [],
-  "author": "Certseeds",
+  "keywords": [
+    "authenticode",
+    "windows",
+    "certificate",
+    "cli"
+  ],
+  "author": {
+    "name": "nanoseeds",
+    "email": "openpgp@mail.certseeds.com",
+    "url": "https://github.com/Certseeds/"
+  },
   "license": "AGPL-3.0-or-later",
-  "dependencies": {
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Certseeds/signscan.git"
+  },
+  "bin": {
+    "signscan": "signscan.exe"
+  },
+  "files": [
+    "signscan.exe",
+    "LICENSE_AGPL_V3_0.md"
+  ],
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
     "@anthropic-ai/claude-code": "^2.1.302"
   }
 }
